@@ -1,0 +1,43 @@
+.dark{
+    color: white;
+}
+
+.dark .auth-form-control{
+    background-color: #3d3d3d;
+    border: 1px solid white;
+}
+
+.dark input{
+    background-color: #4d4d4d;
+    color: white;
+}
+
+.dark input::placeholder{
+    color: rgb(227, 227, 227) !important ;
+}
+
+
+.dark .custom-input{
+    background: #4d4d4d;
+}
+
+.dark .auth-right-text{
+    color: rgb(227, 227, 227) !important;
+}
+
+.dark .auth-left-text{
+    color: white !important;
+}
+
+.dark .style-1{
+    background-color: #4d4d4d;
+    border: 1px solid white;
+}
+
+.dark .text1{
+    color: white !important;
+}
+
+.dark .text2{
+    color: rgb(227, 227, 227) !important;
+}

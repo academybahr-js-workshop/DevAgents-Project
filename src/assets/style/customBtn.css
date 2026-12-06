@@ -1,0 +1,28 @@
+.style-1 {
+    width: 437px;
+    height: 49px;
+    border-radius: 16px;
+    background-color: #08182A;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media screen and (max-width: 600px) {
+    .style-1 {
+        width: 357px;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    .style-1 {
+        width: 280px;
+    }
+}
