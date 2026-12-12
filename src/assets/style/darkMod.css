@@ -1,3 +1,5 @@
+/* auth dark mode */
+
 .dark{
     color: white;
 }
@@ -41,3 +43,5 @@
 .dark .text2{
     color: rgb(227, 227, 227) !important;
 }
+
+
