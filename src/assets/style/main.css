@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    display: flex;
+    overflow: hidden;
+    height: 100%;
+    width: 100%;
+}
+
+#root {
+    width: 100%;
+    height: 100%;
+}
+
+.auth-layout {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)) , url("../images/e2382a2384d39bdaa98fe4ea2440974eecc37520.png") 50% 50%;
+    block-size: 100% 100%;
+    padding:10px 0   ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
