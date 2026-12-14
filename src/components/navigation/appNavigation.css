@@ -1,0 +1,6 @@
+.app-navigation { display: flex; align-items: center; gap: 20px; }
+.app-navigation-item {
+  padding: 0; border: 0; background: transparent; color: inherit;
+  font: inherit; font-size: 15px; font-weight: 600; cursor: pointer;
+}
+.app-navigation-item:hover { opacity: .7; }
