@@ -6,7 +6,7 @@ import {
     CreateProductPage
 } from "./pages/index.js";
 
-// Open the landing page when the app is visited without a route.
+// Writing This For Commit 
 if (!window.location.hash) {
     window.location.hash = "#/";
 }
