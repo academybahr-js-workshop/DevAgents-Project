@@ -51,9 +51,6 @@ const AppHeader = () => {
 
         <div class="header-bottom">
           <div class="header-utilities">
-            <button class="header-icon-btn" type="button" aria-label="علاقه‌مندی‌ها">
-              <span class="header-symbol" aria-hidden="true">♡</span>
-            </button>
             <button class="header-icon-btn" type="button" aria-label="سبد خرید">
               <img src="./src/assets/shopping-basket-line.svg" alt="">
             </button>
