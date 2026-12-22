@@ -3,16 +3,6 @@ import { initEvents } from "../events/index.js"
 let initialRoutData = []
 
 
-const startInitialHash = () => {
-    const initialHash = window.location.hash
-    console.log("initialHash ==>", initialHash)
-    
-    if (initialHash == "") {
-        window.location.hash = `/login`
-    }
-}
-
-startInitialHash()
 
 
 export const getPathName = () => {
@@ -48,7 +38,7 @@ export const rebuildWebPages = () => {
     RootElem.innerHTML = ""
 
     initialRoutData.forEach((rout) => {
-        console.log(rout)
+        // console.log(rout)
 
         if(rout.path == pathName ){
             // console.log(rout)

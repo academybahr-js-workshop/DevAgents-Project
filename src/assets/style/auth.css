@@ -68,13 +68,13 @@
 
 
 .auth-form-control>.auth-form-text-control>.text1 {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: inherit;
     font-size: 24px;
     color: #1A1A1A;
 }
 
 .auth-form-control>.auth-form-text-control>.text2 {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: inherit;
     color: #4C4C4C;
     font-size: 16px;
 }
@@ -96,14 +96,14 @@
 }
 
 .auth-form-control >.auth-bottom-text-control> .auth-left-text{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: inherit;
     color: #08182A;
     cursor: pointer;    
 }
 
 
 .auth-form-control >.auth-bottom-text-control> .auth-right-text{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: inherit;
     color: #4C4C4C;
 }
 

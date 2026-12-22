@@ -1,12 +1,7 @@
 import { authLayout , customInput , customBtn, Formik } from "../../../components/index.js"
 import { html } from "../../../package/events/index.js"
-import injectStyle from "../../../package/injectStyle/injectStyle.js"
 import { useNavigation , rebuildWebPages } from "../../../package/router/router.js"
 
-injectStyle("src/assets/style/main.css")
-injectStyle("src/assets/style/customInput.css")
-injectStyle("src/assets/style/auth.css")
-injectStyle("src/assets/style/customBtn.css")
 
 const registerInputData = [{
 

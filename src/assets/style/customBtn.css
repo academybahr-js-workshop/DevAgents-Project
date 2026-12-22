@@ -4,7 +4,7 @@
     border-radius: 16px;
     background-color: #08182A;
     color: white;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: inherit;
     font-weight: 600;
     cursor: pointer;
     border: none;
